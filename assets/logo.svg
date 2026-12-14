@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="FamiliarGIMP logo">
+  <defs>
+    <linearGradient id="stroke" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2F6FEB"/>
+      <stop offset="1" stop-color="#5BA3FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#323232"/>
+  <rect x="4.5" y="4.5" width="119" height="119" rx="27.5" fill="none" stroke="#4A4A4A"/>
+  <!-- paint stroke -->
+  <path d="M24 92 C 40 70, 58 96, 76 74 S 100 58, 104 64" fill="none" stroke="url(#stroke)" stroke-width="10" stroke-linecap="round"/>
+  <!-- brush -->
+  <g transform="rotate(40 80 44)">
+    <rect x="74" y="12" width="12" height="38" rx="6" fill="#D6D6D6"/>
+    <rect x="73" y="48" width="14" height="8" rx="2" fill="#8C8C8C"/>
+    <path d="M73 56 h14 l-3 14 q-4 6 -8 0 z" fill="#5BA3FF"/>
+  </g>
+</svg>

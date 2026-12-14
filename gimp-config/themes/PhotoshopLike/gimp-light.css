@@ -1,0 +1,47 @@
+/* "PhotoshopLike" - a GIMP 3 theme using Photoshop-style dark grays.
+ * Original CSS (no Adobe assets). Builds on GIMP's own Default dark theme. */
+
+@define-color fg-color               rgb(214,214,214);
+@define-color bg-color               rgb(50,50,50);      /* panel gray   #323232 */
+@define-color border-color           rgb(30,30,30);
+@define-color dimmed-fg-color        rgb(150,150,150);
+@define-color disabled-fg-color      rgb(120,120,120);
+@define-color disabled-button-color  rgb(90,90,90);
+@define-color hover-color            rgb(70,70,70);
+@define-color widget-bg-color        rgb(36,36,36);      /* input fields */
+@define-color selected-color         rgb(78,78,78);      /* selected layer row */
+@define-color extreme-bg-color       rgb(40,40,40);
+@define-color extreme-selected-color rgb(64,64,64);
+@define-color strong-border-color    rgb(38,38,38);
+@define-color stronger-border-color  rgb(66,66,66);
+@define-color edge-border-color      rgb(24,24,24);
+@define-color scrollbar-slider-color rgb(110,110,110);
+@define-color scrollbar-trough-color rgb(50,50,50);
+@define-color ruler-color            rgba(30,30,30,0.3);
+
+@import url("{{GIMP_DATA_URL}}/themes/Default/common-dark.css");
+
+/* Photoshop-style blue accent */
+@define-color ps-accent rgb(56,128,240);
+
+checkbutton check:checked, radiobutton radio:checked {
+  background-color: @ps-accent;
+  border-color: @ps-accent;
+}
+entry:focus, spinbutton:focus, GimpSpinScale entry:focus {
+  border-color: @ps-accent;
+}
+GimpSpinScale entry progress, progressbar trough progress {
+  background-color: rgb(72,96,140);
+}
+button.suggested-action, button.default {
+  background-color: @ps-accent;
+  color: white;
+}
+/* Slightly lighter dock tab strip like Photoshop panel headers */
+notebook > header {
+  background-color: rgb(40,40,40);
+}
+notebook > header tab:checked {
+  background-color: @bg-color;
+}
